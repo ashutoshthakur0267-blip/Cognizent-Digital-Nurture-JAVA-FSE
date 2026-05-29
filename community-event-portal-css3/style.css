@@ -1,0 +1,268 @@
+/* Universal Selector */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body Styles */
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url("images/event1.jpg");
+
+    background-size: cover;
+
+    background-attachment: fixed;
+
+    background-color: #f0f0f0;
+
+    color: #222;
+
+    padding: 20px;
+}
+
+
+/* Navigation Styles */
+
+nav{
+
+    background-color: black;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+}
+
+nav ul{
+
+    display: flex;
+
+    list-style-type: none;
+
+    gap: 20px;
+}
+
+nav li{
+
+    padding: 10px;
+
+    margin: 5px;
+}
+
+
+/* Link Styling */
+
+a:link{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    color: yellow;
+}
+
+a:active{
+    color: red;
+}
+
+a:visited{
+    color: lightgreen;
+}
+
+
+/* Main Header */
+
+#mainHeader{
+
+    background-color: rgba(0,123,255,0.5);
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+}
+
+
+/* Highlight Text */
+
+.highlight{
+
+    font-size: 20px;
+
+    font-style: italic;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+}
+
+
+/* Element Selector */
+
+h2{
+
+    background: linear-gradient(to right, blue, purple);
+
+    color: white;
+
+    padding: 10px;
+
+    margin-top: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 5px;
+}
+
+
+/* Grouping Selector */
+
+h3, p{
+
+    line-height: 1.8;
+
+    letter-spacing: 1px;
+
+    text-align: justify;
+}
+
+
+/* Table Styling */
+
+table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    text-align: center;
+}
+
+td{
+
+    border: 2px solid black;
+
+    padding: 20px;
+
+    background-color: rgba(255,255,255,0.8);
+}
+
+
+/* Zebra Striping */
+
+tr:nth-child(even){
+
+    background-color: #f2f2f2;
+}
+
+
+/* Event Card */
+
+.eventCard{
+
+    border: 3px solid gray;
+
+    padding: 20px;
+
+    margin: 20px;
+
+    outline: 2px solid blue;
+}
+
+
+/* Images */
+
+.gallery-img{
+
+    width: 250px;
+
+    height: 180px;
+
+    border: 3px solid black;
+
+    margin-bottom: 10px;
+}
+
+
+/* Multi Column Layout */
+
+.newsArticle{
+
+    background-color: rgba(255,255,255,0.8);
+
+    padding: 20px;
+
+    column-count: 2;
+
+    column-gap: 30px;
+
+    column-rule: 1px solid gray;
+
+    line-height: 1.8;
+}
+
+
+/* Visibility Hidden */
+
+#hiddenText{
+
+    visibility: hidden;
+}
+
+
+/* Display None */
+
+#noneText{
+
+    display: none;
+}
+
+
+/* Footer */
+
+footer{
+
+    background-color: black;
+
+    color: white;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    text-align: center;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width:768px){
+
+    nav ul{
+
+        flex-direction: column;
+    }
+
+    .gallery-img{
+
+        width: 100%;
+
+        height: auto;
+    }
+
+    body{
+
+        font-size: 14px;
+    }
+
+    .newsArticle{
+
+        column-count: 1;
+    }
+}

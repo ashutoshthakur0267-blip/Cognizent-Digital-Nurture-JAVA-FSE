@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Music Night",
+    "category": "Music",
+    "date": "2026-06-15",
+    "seats": 5
+  },
+  {
+    "name": "Baking Workshop",
+    "category": "Workshop",
+    "date": "2026-06-20",
+    "seats": 8
+  },
+  {
+    "name": "Football Match",
+    "category": "Sports",
+    "date": "2026-06-25",
+    "seats": 10
+  }
+]
